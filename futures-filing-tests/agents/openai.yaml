@@ -1,0 +1,3 @@
+interface:
+  display_name: "期货报备测试"
+  short_description: "分析期货交易系统功能测试要求、审核反馈及补测证据，并完善报备报告。"
